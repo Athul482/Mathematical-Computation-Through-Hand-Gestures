@@ -194,17 +194,17 @@ http://127.0.0.1:8000
 
 ## 👨‍💻 Developers
 
-##Athul V S
+## Athul V S
 
 B.Tech Computer Science & Engineering
 
 - GitHub: https://github.com/Athul482
 - LinkedIn: https://www.linkedin.com/in/athul-vs-837a02264/
   
-My Teammates:
+**My Teammates:
 ,Aswin Vijayan
 ,Aswin P Pillai
-,Adharsh Joseph.
+,Adharsh Joseph.**
 ---
 
 ## 🙏 Acknowledgements
