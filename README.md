@@ -194,7 +194,7 @@ http://127.0.0.1:8000
 
 ## 👨‍💻 Developers
 
-**Athul V S**
+##Athul V S
 
 B.Tech Computer Science & Engineering
 
@@ -202,9 +202,9 @@ B.Tech Computer Science & Engineering
 - LinkedIn: https://www.linkedin.com/in/athul-vs-837a02264/
   
 My Teammates:
--Aswin Vijayan
--Aswin P Pillai
--Adharsh Joseph
+,Aswin Vijayan
+,Aswin P Pillai
+,Adharsh Joseph.
 ---
 
 ## 🙏 Acknowledgements
