@@ -1,80 +1,222 @@
-Mathematical Computation Through Hand Gestures
+# 🧮 Mathematical Computation Through Hand Gestures
 
-## 📝 Overview
-The Mathematical Computation Through Hand Gestures is an innovative project that utilizes OpenCV and Google’s Gemini AI to solve mathematical problems of any complexity. The user can draw the math problem on the screen, and the AI model will interpret the visual input to provide a detailed solution. This project is similar to the Apple iPad calculator but leverages advanced AI technology for enhanced functionality and accuracy.
+> A real-time Computer Vision application that enables users to perform mathematical computations using hand gestures and air writing, providing a touchless and intuitive user experience.
 
-## ✨ Features
-- ✍️ **Draw Math Problems:** Use your finger to draw any mathematical problem on the screen.
-- 🖱️ **Move Around:** Move the pointer around the screen by lifting two fingers.
-- 🗑️ **Reset Canvas:** Erase the current drawing by lifting the thumb.
-- 📤 **Send to AI Model:** Send the visual drawing to the model by lifting the little finger.
-- 📊 **Detailed Solutions:** The model interprets the drawing and displays a detailed solution.
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
+![OpenCV](https://img.shields.io/badge/OpenCV-4.x-green?logo=opencv)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-Hand%20Tracking-orange)
+![Django](https://img.shields.io/badge/Django-Framework-darkgreen?logo=django)
+![License](https://img.shields.io/badge/License-MIT-blue)
 
-## 📋 Requirements
-- 🐍 **Python 3.x**
-- 👁️ **OpenCV 4.8.0.74**
-- ➗ **Numpy 1.23.5**
-- 🖼️ **Pillow 9.3.0**
-- 🤖 **Google Generative AI 0.1.0**
-- 🛠️ **CVZone 1.5.6**
-- 🌐 **Django 4.2**
+---
+
+## 📖 Overview
+
+**Mathematical Computation Through Hand Gestures** is an AI-powered computer vision application that allows users to solve mathematical expressions using **hand gestures** and **air writing** without relying on a keyboard or mouse.
+
+The application leverages **OpenCV** for image processing, **MediaPipe** for accurate hand landmark detection, **Tesseract OCR** for recognizing handwritten mathematical expressions, and **Django** as the backend framework. The system captures live webcam input, interprets gestures in real time, evaluates mathematical expressions, and presents the result both visually and through voice feedback.
+
+Designed with accessibility and interactive learning in mind, the project demonstrates how Computer Vision and Artificial Intelligence can be applied to create touchless human-computer interaction systems.
+
+---
+
+## ✨ Key Features
+
+- ✍️ Air-writing mathematical expressions using hand movements
+- ✋ Finger gesture-based number and operator recognition
+- 🔍 OCR-powered handwritten expression recognition
+- 🧮 Automatic mathematical expression evaluation
+- 🎥 Real-time webcam processing
+- 🔊 Voice output using Text-to-Speech
+- ⚡ Fast and responsive gesture recognition
+- 🎯 User-friendly and touchless interface
+
+---
+
+## 🏗️ System Workflow
+
+```
+Webcam
+   │
+   ▼
+OpenCV Video Processing
+   │
+   ▼
+MediaPipe Hand Detection
+   │
+   ├──────────► Air Writing Module
+   │
+   └──────────► Finger Gesture Recognition
+                     │
+                     ▼
+              Tesseract OCR
+                     │
+                     ▼
+          Mathematical Expression
+                     │
+                     ▼
+         Expression Evaluation Engine
+                     │
+          ┌──────────┴──────────┐
+          ▼                     ▼
+     Display Result        Voice Output
+```
+
+---
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|-----------|--------------|
+| Programming Language | Python |
+| Computer Vision | OpenCV |
+| Hand Tracking | MediaPipe |
+| OCR | Tesseract OCR |
+| Backend | Django |
+| Numerical Computing | NumPy |
+| Image Processing | Pillow |
+| Speech Synthesis | pyttsx3 |
+| Vision Utilities | CVZone |
+
+---
+
+## 📂 Project Structure
+
+```
+Mathematical-Computation-Through-Hand-Gestures/
+│
+├── myproject/
+├── videoapp/
+├── templates/
+├── static/
+├── media/
+├── requirements.txt
+├── manage.py
+├── README.md
+└── LICENSE
+```
+
+---
 
 ## 🚀 Installation
 
-1. **Obtain the Gemini API Key:**
-   - Visit [AI Studio](https://aistudio.google.com) to get your Gemini API key.
+### Clone the Repository
 
-2. **Install Dependencies:**
-   - Run the following command to install the required packages:
-     ```bash
-     pip install -r requirements.txt
-     ```
+```bash
+git clone https://github.com/Athul482/Mathematical-Computation-Through-Hand-Gestures.git
+```
 
-3. **Configure the API Key:**
-   - Add your API key to `videoapp/view.py`.
+### Navigate to the Project
 
-4. **Run the Web Application:**
-   - Start the web server with:
-     ```bash
-     python manage.py runserver
-     ```
+```bash
+cd Mathematical-Computation-Through-Hand-Gestures
+```
 
-5. **Access the Web Application:**
-   - Open your web browser and navigate to [http://127.0.0.1:8000](http://127.0.0.1:8000) to use the app.
+### Create a Virtual Environment
 
-## 🎥 Demo Video
+```bash
+python -m venv venv
+```
 
-Check out the demo video to see the Virtual AI Calculator in action:60k+ reactions
+### Activate the Environment
 
-[Watch the Demo on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7221422183175139328/)
+**Windows**
 
-## 🎨 Drawing Rules
+```bash
+venv\Scripts\activate
+```
 
-To interact with the calculator, follow these drawing rules:
-- ✍️ Draw math problems only when the pointer finger is up.
-- 🖱️ Move around the screen by lifting two fingers.
-- 🗑️ Reset/erase the canvas by lifting the thumb.
-- 📤 Send the visual drawing to the AI model by lifting the little finger.
+**Linux/macOS**
 
-The AI model will then interpret the drawing and display a detailed solution.
+```bash
+source venv/bin/activate
+```
 
-## 📚 Learning Resources
+### Install Dependencies
 
-To better understand the technologies used in this project, you can explore the following resources:
-- **OpenCV Documentation:** [OpenCV Documentation](https://docs.opencv.org/)
-- **OpenCV Detailed Video:** [OpenCV Video](https://youtu.be/oXlwWbU8l2o?si=8UFFRz7uRiHsULZr)
-- **Air Canvas Setup:** [Air Canvas](https://youtu.be/T7sjrWc4QEc?si=nHRhGhyf86rPtbO3)
+```bash
+pip install -r requirements.txt
+```
 
-## 🤝 Contribution
+### Run the Application
 
-We welcome contributions to enhance this project. Feel free to submit issues and pull requests. Your feedback and suggestions are highly appreciated!
+```bash
+python manage.py runserver
+```
+
+Open your browser:
+
+```
+http://127.0.0.1:8000
+```
+
+---
+
+## 🎮 How It Works
+
+### Air Writing Mode
+
+- Draw mathematical expressions in the air using your index finger.
+- OCR converts handwritten expressions into digital text.
+- The expression is automatically evaluated.
+- The result is displayed and spoken aloud.
+
+### Finger Gesture Mode
+
+- Recognize numbers using finger counting.
+- Select arithmetic operators through predefined gestures.
+- Automatically generate and evaluate expressions in real time.
+
+---
+
+## 🎯 Applications
+
+- Smart Classrooms
+- Educational Technology
+- Touchless Human-Computer Interaction
+- Accessibility Solutions
+- Interactive Mathematics Learning
+- AI-Based Learning Systems
+
+---
+
+## 🚀 Future Enhancements
+
+- Scientific Calculator
+- Algebraic Equation Solver
+- Graph Plotting
+- Deep Learning-based Gesture Recognition
+- Multi-Hand Gesture Support
+- Mobile Application
+- Cloud Deployment
+
+---
+
+## 👨‍💻 Developers
+
+**Athul V S**
+
+B.Tech Computer Science & Engineering
+
+- GitHub: https://github.com/Athul482
+- LinkedIn: https://www.linkedin.com/in/athul-vs-837a02264/
+  
+My Teammates:
+-Aswin Vijayan
+-Aswin P Pillai
+-Adharsh Joseph
+---
+
+## 🙏 Acknowledgements
+
+I sincerely thank my project guide, faculty members, and teammates for their continuous guidance, encouragement, and support throughout the development of this project.
+
+---
 
 ## 📜 License
 
-This project is licensed under the MIT License. See the LICENSE file for details.
+This project is developed for educational purpose.
 
-## 🙏 Acknowledgments
+---
 
-- Thanks to everyone who has supported this project.
-
-
+⭐ **If you found this project helpful, please consider giving it a Star on GitHub!**
